@@ -1,0 +1,26 @@
+PRIMEGUARD ID CARD SYSTEM – INSTALLABLE APP (PWA)
+
+WHAT THIS FOLDER IS
+  index.html, manifest.webmanifest, sw.js and the icons folder together make an installable web app.
+  It contains NO employee data – only the program. Staff data stays on each phone/PC.
+
+PUBLISH (free, ~5 minutes) – GitHub Pages
+  1. Create a free account at github.com and a new repository (e.g. "pg-id").
+     Choose PRIVATE-to-edit but note: GitHub Pages sites are public on the internet (the page shows an empty system only).
+  2. Upload ALL files in this folder (keep the icons folder).
+  3. Settings > Pages > Source: "Deploy from a branch" > main / (root) > Save.
+  4. After a minute you get a link such as https://yourname.github.io/pg-id/
+  Any other web hosting (cPanel, Netlify, Cloudflare Pages) works the same – it just needs HTTPS.
+
+INSTALL ON ANDROID  : open the link in Chrome > menu (3 dots) > "Install app" (or "Add to Home screen").
+INSTALL ON iPHONE   : open the link in SAFARI > Share button > "Add to Home Screen".
+INSTALL ON PC       : open the link in Chrome/Edge > install icon in the address bar.
+
+AFTER INSTALLING, it works offline. Open it once while online first.
+
+UPDATING: replace index.html on the host and change VERSION in sw.js (e.g. pgid-v2). Users get the update next time they open the app online.
+
+IMPORTANT
+  - Each device keeps its own data. Move data between devices with "Export full backup" / "Import backup".
+  - iPhone: keep the app on the Home Screen and open it at least monthly; export a backup regularly.
+  - Set a PIN (Data Safety panel) on every phone.
